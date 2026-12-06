@@ -20,7 +20,7 @@ def RunExample():
     hst = r.evaluate("hst <- hist(vec)", "list")
     hst_counts = r.asNumeric(hst["counts"])
     print(list(hst_counts))
-    raw_input("Push any key.")
+    input("Push any key.")
     r.evaluate("dev.off()")
     #
     # Example of DataFrame.
